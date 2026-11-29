@@ -70,7 +70,7 @@ def test_excel_sheets_columns_and_sorting(client, session, cars):
     assert ws.freeze_panes == "A2"
     assert ws.auto_filter.ref == "A1:E6"
     assert ws["A1"].font.bold
-    assert ws["A2"].number_format == "DD.MM.YYYY"
+    assert ws["A2"].number_format == "dd.mm.yyyy"
     assert ws["E2"].number_format == "#,##0"
 
     rows = list(wb["Возвраты"].iter_rows(values_only=True))

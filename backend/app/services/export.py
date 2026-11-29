@@ -15,7 +15,8 @@ from app.models import Car, Return, Sale
 from app.routers.common import period_filter
 from app.timeutil import local_date
 
-DATE_FORMAT = "DD.MM.YYYY"
+# Строчными: мобильный Excel читает заглавные DD как номер дня в году.
+DATE_FORMAT = "dd.mm.yyyy"
 PRICE_FORMAT = "#,##0"
 BOLD = Font(bold=True)
 
